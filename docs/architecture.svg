@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="FSA Spend-Down Planner architecture diagram">
+  <rect width="920" height="300" fill="#fff8f0"/>
+  <text x="30" y="42" font-family="sans-serif" font-size="24" font-weight="bold" fill="#b00020">FSA Spend-Down Planner — architecture</text>
+  <g font-family="sans-serif" font-size="15" fill="#1a1a1a">
+    <rect x="30" y="80" width="190" height="80" rx="10" fill="#ffffff" stroke="#b00020" stroke-width="2"/>
+    <text x="50" y="112" font-weight="bold">Planner UI</text>
+    <text x="50" y="136">React + TypeScript</text>
+    <text x="50" y="154">accessible form</text>
+    <rect x="290" y="80" width="190" height="80" rx="10" fill="#ffffff" stroke="#b00020" stroke-width="2"/>
+    <text x="310" y="112" font-weight="bold">POST /api/analyze</text>
+    <text x="310" y="136">Node.js REST API</text>
+    <text x="310" y="154">validation + 400s</text>
+    <rect x="550" y="80" width="340" height="80" rx="10" fill="#b00020"/>
+    <text x="570" y="112" font-weight="bold" fill="#ffffff">lib/fsa.js — pure core (integer cents)</text>
+    <text x="570" y="136" fill="#ffffff">balance · leftover · carryover / grace / forfeit</text>
+    <text x="570" y="154" fill="#ffffff">tax savings vs forfeiture · spend-down plan</text>
+    <rect x="290" y="200" width="190" height="64" rx="10" fill="#ffffff" stroke="#1a1a1a"/>
+    <text x="310" y="228" font-weight="bold">Saved scenarios</text>
+    <text x="310" y="250">in-memory via REST</text>
+    <rect x="550" y="200" width="340" height="64" rx="10" fill="#ffffff" stroke="#1a1a1a"/>
+    <text x="570" y="228" font-weight="bold">Sensitivity</text>
+    <text x="570" y="250">spend more · plan rule · next-year election</text>
+  </g>
+  <g stroke="#1a1a1a" stroke-width="2" fill="none">
+    <path d="M220 120 H282" marker-end="url(#a)"/>
+    <path d="M480 120 H542" marker-end="url(#a)"/>
+    <path d="M720 160 V192" marker-end="url(#a)"/>
+    <path d="M550 232 H488" marker-end="url(#a)"/>
+  </g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#1a1a1a"/></marker></defs>
+</svg>
